@@ -63,9 +63,3 @@ If one symbol shows `news=0`, rerun just that symbol and then rebuild signals:
 - SEC EDGAR `data.sec.gov` submissions endpoints do not require API keys, but requests should include a descriptive `User-Agent` and be rate-limited.
 - GDELT ArtList is used for drilldown; TimelineVolRaw is used as daily count source.
 - Wikimedia pageviews are queried in daily granularity.
-
-## Remaining work for production hardening
-- Add Alembic initial migration and CI migration checks
-- Add integration tests with a temporary Postgres service
-- Add Redis-backed distributed rate limiter for SEC/GDELT
-- Add request tracing/metrics export (Prometheus/OpenTelemetry)
